@@ -1,0 +1,27 @@
+{
+  "name": "@mcp-learning/proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "mcp": "tsx src/config/cli.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "isomorphic-dompurify": "^3.18.0",
+    "pg": "^8.12.0",
+    "ws": "^8.17.0",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "@types/dompurify": "^3.0.5",
+    "@types/pg": "^8.11.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.15.0"
+  }
+}

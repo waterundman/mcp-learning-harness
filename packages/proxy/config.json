@@ -1,0 +1,33 @@
+{
+  "servers": {
+    "blender": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "blender-mcp"],
+      "env": {
+        "PATH": "${PATH}",
+        "HOME": "${HOME}",
+        "NODE_ENV": "${NODE_ENV:development}"
+      },
+      "enabled": true
+    },
+    "github": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      },
+      "enabled": false
+    },
+    "filesystem": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "D:\\"],
+      "enabled": false
+    }
+  },
+  "api": {
+    "url": "http://localhost:4500"
+  }
+}

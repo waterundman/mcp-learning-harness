@@ -1,0 +1,1 @@
+{"version":3,"file":"explainer.d.ts","sourceRoot":"","sources":["explainer.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,aAAa,EAAE,MAAM,aAAa,CAAC;AAIjD,qBAAa,aAAa;IACxB,OAAO,CAAC,OAAO,EAAE,MAAM,EAAE,OAAO,CAAC,EAAE;QAAE,QAAQ,CAAC,EAAE,MAAM,CAAC;QAAC,aAAa,CAAC,EAAE,MAAM,CAAA;KAAE,GAAG,aAAa,GAAG,IAAI;IAoBvG,OAAO,CAAC,aAAa;CAMtB"}

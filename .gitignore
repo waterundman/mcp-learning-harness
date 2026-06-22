@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.next/
+*.tgz
+.env
+.env.local
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Docs (project documentation, not source code)
+docs/
+
+# MCP Server configs (may contain tokens/secrets)
+configs/

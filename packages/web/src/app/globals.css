@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+:root {
+  /* ── 表面 ── */
+  --bg-base: oklch(0.13 0.01 260);
+  --bg-surface: oklch(0.16 0.01 260);
+  --bg-raised: oklch(0.20 0.01 260);
+  --bg-overlay: oklch(0.24 0.01 260);
+  --bg-deep: oklch(0.10 0.01 260);
+  --bg-selected: oklch(0.18 0.02 250);
+
+  /* ── 文字 ── */
+  --text-primary: oklch(0.90 0.005 260);
+  --text-secondary: oklch(0.60 0.01 260);
+  --text-tertiary: oklch(0.45 0.01 260);
+
+  /* ── 边框 ── */
+  --border-default: oklch(0.28 0.01 260);
+  --border-subtle: oklch(0.22 0.01 260);
+
+  /* ── 语义色 ── */
+  --accent: oklch(0.62 0.10 250);
+  --accent-muted: oklch(0.52 0.07 250);
+  --status-info: oklch(0.65 0.10 240);
+  --status-success: oklch(0.65 0.12 155);
+  --status-warning: oklch(0.70 0.12 80);
+  --status-danger: oklch(0.60 0.15 25);
+  --status-credential: oklch(0.60 0.10 300);
+
+  /* ── 风险等级 ── */
+  --risk-read: var(--status-success);
+  --risk-write: var(--status-warning);
+  --risk-destructive: var(--status-danger);
+  --risk-credentialed: var(--status-credential);
+
+  /* ── 字体 ── */
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), 'Cascadia Code', 'Fira Code', monospace;
+
+  /* ── 圆角 ── */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* ── 阴影 ── */
+  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.3);
+  --shadow-md: 0 2px 8px oklch(0 0 0 / 0.4);
+  --shadow-lg: 0 4px 16px oklch(0 0 0 / 0.5);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-default) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 3px;
+}
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow: hidden;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes fade-in-up {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+.animate-fade-in-up { animation: fade-in-up 0.3s ease-out; }
+
+.card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--accent-muted);
+  box-shadow: var(--shadow-sm);
+}
+
+/* React Flow overrides */
+.react-flow__background {
+  background: var(--bg-base) !important;
+}
+
+.react-flow__minimap {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-default) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.react-flow__controls {
+  border: 1px solid var(--border-default) !important;
+  border-radius: var(--radius-md) !important;
+  overflow: hidden;
+}
+
+.react-flow__controls button {
+  background: var(--bg-surface) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+}
+
+.react-flow__controls button:hover {
+  background: var(--bg-raised) !important;
+}
+
+/* Cytoscape container */
+.cytoscape-container {
+  background: radial-gradient(ellipse at center, var(--bg-surface) 0%, var(--bg-base) 100%);
+}
+
+.text-display {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.text-section-title {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}

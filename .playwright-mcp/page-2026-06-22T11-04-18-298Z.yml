@@ -1,0 +1,752 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2Fsearch&source=header
+            - button "Appearance settings" [ref=e58] [cursor=pointer]:
+              - img
+  - main [ref=e61]:
+    - generic [ref=e64]:
+      - heading "repositories Search Results · mcp proxy gateway" [level=1] [ref=e65]
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - region "Filter by" [ref=e70]:
+            - heading "Filter by" [level=2] [ref=e71]
+            - list "Filter by" [ref=e76]:
+              - listitem [ref=e77]:
+                - list [ref=e78]:
+                  - listitem [ref=e79]:
+                    - link "Code (...) results" [ref=e80] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway&type=code
+                      - generic:
+                        - img
+                      - generic [ref=e81]:
+                        - generic [ref=e82]: Code
+                        - generic:
+                          - generic: ...
+                          - generic: (...)
+                          - generic: results
+                  - listitem [ref=e83]:
+                    - link "Repositories (181) results" [ref=e84] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories
+                      - generic:
+                        - img
+                      - generic [ref=e85]:
+                        - generic [ref=e86]: Repositories
+                        - generic:
+                          - generic: "181"
+                          - generic: (181)
+                          - generic: results
+                  - listitem [ref=e87]:
+                    - link "Issues (6k) results" [ref=e88] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway&type=issues
+                      - generic:
+                        - img
+                      - generic [ref=e89]:
+                        - generic [ref=e90]: Issues
+                        - generic:
+                          - generic: 6k
+                          - generic: (6k)
+                          - generic: results
+                  - listitem [ref=e91]:
+                    - link "Pull requests (34k) results" [ref=e92] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway&type=pullrequests
+                      - generic:
+                        - img
+                      - generic [ref=e93]:
+                        - generic [ref=e94]: Pull requests
+                        - generic:
+                          - generic: 34k
+                          - generic: (34k)
+                          - generic: results
+                  - listitem [ref=e95]:
+                    - link "Discussions (585) results" [ref=e96] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway&type=discussions
+                      - generic:
+                        - img
+                      - generic [ref=e97]:
+                        - generic [ref=e98]: Discussions
+                        - generic:
+                          - generic: "585"
+                          - generic: (585)
+                          - generic: results
+                  - listitem [ref=e99]:
+                    - link "Users (0) results" [ref=e100] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway&type=users
+                      - generic:
+                        - img
+                      - generic [ref=e101]:
+                        - generic [ref=e102]: Users
+                        - generic:
+                          - generic: "0"
+                          - generic: (0)
+                          - generic: results
+                  - listitem [ref=e103]:
+                    - button "More" [ref=e104] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic [ref=e106]: More
+              - listitem [ref=e107]
+              - listitem [ref=e108]:
+                - heading "Languages" [level=3] [ref=e110]
+                - list "Languages" [ref=e111]:
+                  - listitem [ref=e112]:
+                    - link "Python" [ref=e113] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3APython&type=repositories&s=stars
+                      - generic "Python" [ref=e117]
+                  - listitem [ref=e118]:
+                    - link "TypeScript" [ref=e119] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3ATypeScript&type=repositories&s=stars
+                      - generic "TypeScript" [ref=e123]
+                  - listitem [ref=e124]:
+                    - link "Go" [ref=e125] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3AGo&type=repositories&s=stars
+                      - generic "Go" [ref=e129]
+                  - listitem [ref=e130]:
+                    - link "Rust" [ref=e131] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3ARust&type=repositories&s=stars
+                      - generic "Rust" [ref=e135]
+                  - listitem [ref=e136]:
+                    - link "Java" [ref=e137] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3AJava&type=repositories&s=stars
+                      - generic "Java" [ref=e141]
+                  - listitem [ref=e142]:
+                    - link "JavaScript" [ref=e143] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3AJavaScript&type=repositories&s=stars
+                      - generic "JavaScript" [ref=e147]
+                  - listitem [ref=e148]:
+                    - link "HTML" [ref=e149] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3AHTML&type=repositories&s=stars
+                      - generic "HTML" [ref=e153]
+                  - listitem [ref=e154]:
+                    - link "C#" [ref=e155] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3AC%23&type=repositories&s=stars
+                      - generic "C#" [ref=e159]
+                  - listitem [ref=e160]:
+                    - link "Dockerfile" [ref=e161] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3ADockerfile&type=repositories&s=stars
+                      - generic "Dockerfile" [ref=e165]
+                  - listitem [ref=e166]:
+                    - link "HCL" [ref=e167] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+language%3AHCL&type=repositories&s=stars
+                      - generic "HCL" [ref=e171]
+                  - listitem [ref=e172]:
+                    - button "More languages..." [ref=e173] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "More languages..." [ref=e176]
+                  - listitem [ref=e177]
+              - listitem [ref=e178]:
+                - heading "Advanced" [level=3] [ref=e180]
+                - list "Advanced" [ref=e181]:
+                  - listitem [ref=e182]:
+                    - button "Owner" [ref=e183] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Owner" [ref=e187]
+                  - listitem [ref=e188]:
+                    - button "Size" [ref=e189] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Size" [ref=e193]
+                  - listitem [ref=e194]:
+                    - button "Number of followers" [ref=e195] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Number of followers" [ref=e199]
+                  - listitem [ref=e200]:
+                    - button "Number of forks" [ref=e201] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Number of forks" [ref=e205]
+                  - listitem [ref=e206]:
+                    - button "Number of stars" [ref=e207] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Number of stars" [ref=e211]
+                  - listitem [ref=e212]:
+                    - button "Date created" [ref=e213] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Date created" [ref=e217]
+                  - listitem [ref=e218]:
+                    - button "Date pushed" [ref=e219] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Date pushed" [ref=e223]
+                  - listitem [ref=e224]:
+                    - button "Topic" [ref=e225] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Topic" [ref=e229]
+                  - listitem [ref=e230]:
+                    - button "License" [ref=e231] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "License" [ref=e235]
+                  - listitem [ref=e236]:
+                    - button "Archived" [ref=e237] [cursor=pointer]:
+                      - generic:
+                        - img
+                      - generic "Archived" [ref=e241]
+                  - listitem [ref=e242]:
+                    - link "Public" [ref=e243] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+is%3Apublic&type=repositories&s=stars
+                      - generic:
+                        - img
+                      - generic "Public" [ref=e247]
+                  - listitem [ref=e248]:
+                    - link "Private" [ref=e249] [cursor=pointer]:
+                      - /url: https://github.com/search?q=mcp+proxy+gateway+is%3Aprivate&type=repositories&s=stars
+                      - generic:
+                        - img
+                      - generic "Private" [ref=e253]
+              - listitem [ref=e254]
+              - listitem [ref=e255]:
+                - link "Advanced search" [ref=e256] [cursor=pointer]:
+                  - /url: /search/advanced
+                  - generic:
+                    - img
+                  - generic [ref=e258]: Advanced search
+          - slider "Draggable pane splitter" [ref=e260]
+        - generic [ref=e263]:
+          - generic [ref=e264]:
+            - generic [ref=e266]:
+              - generic [ref=e267]:
+                - generic [ref=e268]:
+                  - generic [ref=e269]: 181 results
+                  - generic [ref=e270]: (401 ms)
+                - heading "181 results" [active] [level=2] [ref=e271]
+              - generic [ref=e272]:
+                - 'button "Sort by: Most stars" [ref=e274] [cursor=pointer]':
+                  - generic [ref=e276]: "Sort by: Most stars"
+                  - generic:
+                    - img
+                - button "Open column options" [ref=e278] [cursor=pointer]:
+                  - img [ref=e279]
+            - generic [ref=e283]:
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - heading "IBM/mcp-context-forge" [level=3] [ref=e287]:
+                    - link "IBM/mcp-context-forge" [ref=e291] [cursor=pointer]:
+                      - /url: /IBM/mcp-context-forge
+                      - generic [ref=e292]:
+                        - text: IBM/
+                        - emphasis [ref=e293]: mcp
+                        - text: "-context-forge"
+                  - generic [ref=e295]:
+                    - text: An AI
+                    - emphasis [ref=e296]: Gateway
+                    - text: ", registry, and"
+                    - emphasis [ref=e297]: proxy
+                    - text: that sits in front of any
+                    - emphasis [ref=e298]: MCP
+                    - text: ", A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized di…"
+                  - generic [ref=e299]:
+                    - link "python" [ref=e301] [cursor=pointer]:
+                      - /url: /topics/python
+                    - link "docker" [ref=e303] [cursor=pointer]:
+                      - /url: /topics/docker
+                    - link "kubernetes" [ref=e305] [cursor=pointer]:
+                      - /url: /topics/kubernetes
+                    - link "devops" [ref=e307] [cursor=pointer]:
+                      - /url: /topics/devops
+                    - link "jwt" [ref=e309] [cursor=pointer]:
+                      - /url: /topics/jwt
+                  - list [ref=e310]:
+                    - listitem [ref=e311]:
+                      - generic "Python language" [ref=e314]: Python
+                    - generic [ref=e315]: ·
+                    - listitem [ref=e316]:
+                      - link "3939 stars" [ref=e317] [cursor=pointer]:
+                        - /url: /IBM/mcp-context-forge/stargazers
+                        - img [ref=e318]
+                        - generic [ref=e320]: 3.9k
+                    - generic [ref=e321]: ·
+                    - listitem [ref=e322]:
+                      - generic [ref=e323]:
+                        - text: Updated
+                        - generic "2026年6月22日 GMT+8 19:02" [ref=e324]: 1 minute ago
+                - link "Star" [ref=e327] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e328]:
+                    - generic:
+                      - img
+                    - generic [ref=e329]: Star
+              - generic [ref=e331]:
+                - generic [ref=e332]:
+                  - heading "hoophq/hoop" [level=3] [ref=e333]:
+                    - link "hoophq/hoop" [ref=e337] [cursor=pointer]:
+                      - /url: /hoophq/hoop
+                  - generic [ref=e339]:
+                    - text: One
+                    - emphasis [ref=e340]: gateway
+                    - text: in front of every protocol. Same policy across
+                    - emphasis [ref=e341]: MCP
+                    - text: ", LLMs, databases and containers. Wire-level enforcement at under 5ms."
+                  - generic [ref=e342]:
+                    - link "agent" [ref=e344] [cursor=pointer]:
+                      - /url: /topics/agent
+                    - link "security" [ref=e346] [cursor=pointer]:
+                      - /url: /topics/security
+                    - link "proxy" [ref=e348] [cursor=pointer]:
+                      - /url: /topics/proxy
+                    - link "mcp" [ref=e350] [cursor=pointer]:
+                      - /url: /topics/mcp
+                    - link "grpc" [ref=e352] [cursor=pointer]:
+                      - /url: /topics/grpc
+                  - list [ref=e353]:
+                    - listitem [ref=e354]:
+                      - generic "Go language" [ref=e357]: Go
+                    - generic [ref=e358]: ·
+                    - listitem [ref=e359]:
+                      - link "732 stars" [ref=e360] [cursor=pointer]:
+                        - /url: /hoophq/hoop/stargazers
+                        - img [ref=e361]
+                        - generic [ref=e363]: "732"
+                    - generic [ref=e364]: ·
+                    - listitem [ref=e365]:
+                      - generic [ref=e366]:
+                        - text: Updated
+                        - generic "2026年6月20日 GMT+8 05:27" [ref=e367]: 2 days ago
+                - link "Star" [ref=e370] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e371]:
+                    - generic:
+                      - img
+                    - generic [ref=e372]: Star
+              - generic [ref=e374]:
+                - generic [ref=e375]:
+                  - heading "microsoft/mcp-gateway" [level=3] [ref=e376]:
+                    - link "microsoft/mcp-gateway" [ref=e380] [cursor=pointer]:
+                      - /url: /microsoft/mcp-gateway
+                      - generic [ref=e381]:
+                        - text: microsoft/
+                        - emphasis [ref=e382]: mcp
+                        - text: "-"
+                        - emphasis [ref=e383]: gateway
+                  - generic [ref=e385]:
+                    - emphasis [ref=e386]: MCP
+                    - emphasis [ref=e387]: Gateway
+                    - text: is a reverse
+                    - emphasis [ref=e388]: proxy
+                    - text: and management layer for
+                    - emphasis [ref=e389]: MCP
+                    - text: servers, enabling scalable, session-aware stateful routing and lifecycle mana…
+                  - generic [ref=e390]:
+                    - link "docker" [ref=e392] [cursor=pointer]:
+                      - /url: /topics/docker
+                    - link "kubernetes" [ref=e394] [cursor=pointer]:
+                      - /url: /topics/kubernetes
+                    - link "ai" [ref=e396] [cursor=pointer]:
+                      - /url: /topics/ai
+                    - link "csharp" [ref=e398] [cursor=pointer]:
+                      - /url: /topics/csharp
+                    - link "powershell" [ref=e400] [cursor=pointer]:
+                      - /url: /topics/powershell
+                  - list [ref=e401]:
+                    - listitem [ref=e402]:
+                      - generic "C# language" [ref=e405]: C#
+                    - generic [ref=e406]: ·
+                    - listitem [ref=e407]:
+                      - link "702 stars" [ref=e408] [cursor=pointer]:
+                        - /url: /microsoft/mcp-gateway/stargazers
+                        - img [ref=e409]
+                        - generic [ref=e411]: "702"
+                    - generic [ref=e412]: ·
+                    - listitem [ref=e413]:
+                      - generic [ref=e414]:
+                        - text: Updated
+                        - generic "2026年6月20日 GMT+8 07:34" [ref=e415]: 2 days ago
+                - link "Star" [ref=e418] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e419]:
+                    - generic:
+                      - img
+                    - generic [ref=e420]: Star
+              - generic [ref=e422]:
+                - generic [ref=e423]:
+                  - heading "apache/casbin-gateway" [level=3] [ref=e424]:
+                    - link "apache/casbin-gateway" [ref=e428] [cursor=pointer]:
+                      - /url: /apache/casbin-gateway
+                      - generic [ref=e429]:
+                        - text: apache/casbin-
+                        - emphasis [ref=e430]: gateway
+                  - generic [ref=e432]:
+                    - text: Casbin AI &
+                    - emphasis [ref=e433]: MCP
+                    - text: security
+                    - emphasis [ref=e434]: gateway
+                    - text: "for HTTP, online demo:"
+                    - link "https://door.caswaf.com" [ref=e435] [cursor=pointer]:
+                      - /url: https://door.caswaf.com
+                  - generic [ref=e436]:
+                    - link "http" [ref=e438] [cursor=pointer]:
+                      - /url: /topics/http
+                    - link "oauth" [ref=e440] [cursor=pointer]:
+                      - /url: /topics/oauth
+                    - link "ai" [ref=e442] [cursor=pointer]:
+                      - /url: /topics/ai
+                    - link "proxy" [ref=e444] [cursor=pointer]:
+                      - /url: /topics/proxy
+                    - link "firewall" [ref=e446] [cursor=pointer]:
+                      - /url: /topics/firewall
+                  - list [ref=e447]:
+                    - listitem [ref=e448]:
+                      - generic "Go language" [ref=e451]: Go
+                    - generic [ref=e452]: ·
+                    - listitem [ref=e453]:
+                      - link "560 stars" [ref=e454] [cursor=pointer]:
+                        - /url: /apache/casbin-gateway/stargazers
+                        - img [ref=e455]
+                        - generic [ref=e457]: "560"
+                    - generic [ref=e458]: ·
+                    - listitem [ref=e459]:
+                      - generic [ref=e460]:
+                        - text: Updated
+                        - generic "2026年6月9日 GMT+8 22:30" [ref=e461]: 12 days ago
+                - link "Star" [ref=e464] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e465]:
+                    - generic:
+                      - img
+                    - generic [ref=e466]: Star
+              - generic [ref=e468]:
+                - generic [ref=e469]:
+                  - heading "lasso-security/mcp-gateway" [level=3] [ref=e470]:
+                    - link "lasso-security/mcp-gateway" [ref=e474] [cursor=pointer]:
+                      - /url: /lasso-security/mcp-gateway
+                      - generic [ref=e475]:
+                        - text: lasso-security/
+                        - emphasis [ref=e476]: mcp
+                        - text: "-"
+                        - emphasis [ref=e477]: gateway
+                  - generic [ref=e479]:
+                    - text: A plugin-based
+                    - emphasis [ref=e480]: gateway
+                    - text: that orchestrates other
+                    - emphasis [ref=e481]: MCPs
+                    - text: and allows developers to build upon it enterprise-grade agents.
+                  - generic [ref=e482]:
+                    - link "python" [ref=e484] [cursor=pointer]:
+                      - /url: /topics/python
+                    - link "agent" [ref=e486] [cursor=pointer]:
+                      - /url: /topics/agent
+                    - link "proxy" [ref=e488] [cursor=pointer]:
+                      - /url: /topics/proxy
+                    - link "mcp" [ref=e490] [cursor=pointer]:
+                      - /url: /topics/mcp
+                    - link "gateway" [ref=e492] [cursor=pointer]:
+                      - /url: /topics/gateway
+                  - list [ref=e493]:
+                    - listitem [ref=e494]:
+                      - generic "Python language" [ref=e497]: Python
+                    - generic [ref=e498]: ·
+                    - listitem [ref=e499]:
+                      - link "376 stars" [ref=e500] [cursor=pointer]:
+                        - /url: /lasso-security/mcp-gateway/stargazers
+                        - img [ref=e501]
+                        - generic [ref=e503]: "376"
+                    - generic [ref=e504]: ·
+                    - listitem [ref=e505]:
+                      - generic [ref=e506]:
+                        - text: Updated
+                        - generic "2026年1月22日 GMT+8 21:07" [ref=e507]: on 1月22日
+                - link "Star" [ref=e510] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e511]:
+                    - generic:
+                      - img
+                    - generic [ref=e512]: Star
+              - generic [ref=e514]:
+                - generic [ref=e515]:
+                  - heading "HotRiceNoodles/CrossLink" [level=3] [ref=e516]:
+                    - link "HotRiceNoodles/CrossLink" [ref=e520] [cursor=pointer]:
+                      - /url: /HotRiceNoodles/CrossLink
+                  - generic [ref=e522]:
+                    - text: Unified large model
+                    - emphasis [ref=e523]: proxy
+                    - emphasis [ref=e524]: gateway
+                    - text: ", providing load balancing, fault transfer, current limiting, budget management, content auditing, cachi…"
+                  - list [ref=e525]:
+                    - listitem [ref=e526]:
+                      - generic "Go language" [ref=e529]: Go
+                    - generic [ref=e530]: ·
+                    - listitem [ref=e531]:
+                      - link "190 stars" [ref=e532] [cursor=pointer]:
+                        - /url: /HotRiceNoodles/CrossLink/stargazers
+                        - img [ref=e533]
+                        - generic [ref=e535]: "190"
+                    - generic [ref=e536]: ·
+                    - listitem [ref=e537]:
+                      - generic [ref=e538]:
+                        - text: Updated
+                        - generic "2026年6月22日 GMT+8 16:33" [ref=e539]: 2 hours ago
+                - link "Star" [ref=e542] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e543]:
+                    - generic:
+                      - img
+                    - generic [ref=e544]: Star
+              - generic [ref=e546]:
+                - generic [ref=e547]:
+                  - heading "sxhxliang/mcp-access-point" [level=3] [ref=e548]:
+                    - link "sxhxliang/mcp-access-point" [ref=e552] [cursor=pointer]:
+                      - /url: /sxhxliang/mcp-access-point
+                      - generic [ref=e553]:
+                        - text: sxhxliang/
+                        - emphasis [ref=e554]: mcp
+                        - text: "-access-point"
+                  - generic [ref=e556]:
+                    - text: Turn a web server into an
+                    - emphasis [ref=e557]: MCP
+                    - text: server in one click without making any code changes.
+                  - generic [ref=e558]:
+                    - link "proxy" [ref=e560] [cursor=pointer]:
+                      - /url: /topics/proxy
+                    - link "mcp" [ref=e562] [cursor=pointer]:
+                      - /url: /topics/mcp
+                    - link "gateway" [ref=e564] [cursor=pointer]:
+                      - /url: /topics/gateway
+                    - link "mcp-servers" [ref=e566] [cursor=pointer]:
+                      - /url: /topics/mcp-servers
+                  - list [ref=e567]:
+                    - listitem [ref=e568]:
+                      - generic "Rust language" [ref=e571]: Rust
+                    - generic [ref=e572]: ·
+                    - listitem [ref=e573]:
+                      - link "176 stars" [ref=e574] [cursor=pointer]:
+                        - /url: /sxhxliang/mcp-access-point/stargazers
+                        - img [ref=e575]
+                        - generic [ref=e577]: "176"
+                    - generic [ref=e578]: ·
+                    - listitem [ref=e579]:
+                      - generic [ref=e580]:
+                        - text: Updated
+                        - generic "2026年3月11日 GMT+8 11:03" [ref=e581]: on 3月11日
+                - link "Star" [ref=e584] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e585]:
+                    - generic:
+                      - img
+                    - generic [ref=e586]: Star
+              - generic [ref=e588]:
+                - generic [ref=e589]:
+                  - heading "aiguicai/MCP-Gateway" [level=3] [ref=e590]:
+                    - link "aiguicai/MCP-Gateway" [ref=e594] [cursor=pointer]:
+                      - /url: /aiguicai/MCP-Gateway
+                      - generic [ref=e595]:
+                        - text: aiguicai/
+                        - emphasis [ref=e596]: MCP
+                        - text: "-"
+                        - emphasis [ref=e597]: Gateway
+                  - generic [ref=e599]:
+                    - text: Unify multiple
+                    - emphasis [ref=e600]: MCP
+                    - text: Servers & Skills into a single
+                    - emphasis [ref=e601]: gateway
+                    - text: — with
+                    - emphasis [ref=e602]: proxy
+                    - text: "forwarding, authentication, and a management API. Typical use: exp…"
+                  - list [ref=e603]:
+                    - listitem [ref=e604]:
+                      - generic "Rust language" [ref=e607]: Rust
+                    - generic [ref=e608]: ·
+                    - listitem [ref=e609]:
+                      - link "144 stars" [ref=e610] [cursor=pointer]:
+                        - /url: /aiguicai/MCP-Gateway/stargazers
+                        - img [ref=e611]
+                        - generic [ref=e613]: "144"
+                    - generic [ref=e614]: ·
+                    - listitem [ref=e615]:
+                      - generic [ref=e616]:
+                        - text: Updated
+                        - generic "2026年5月27日 GMT+8 16:07" [ref=e617]: 26 days ago
+                - link "Star" [ref=e620] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e621]:
+                    - generic:
+                      - img
+                    - generic [ref=e622]: Star
+              - generic [ref=e624]:
+                - generic [ref=e625]:
+                  - heading "hyprmcp/mcp-gateway Public archive" [level=3] [ref=e626]:
+                    - generic [ref=e627]:
+                      - link "hyprmcp/mcp-gateway" [ref=e630] [cursor=pointer]:
+                        - /url: /hyprmcp/mcp-gateway
+                        - generic [ref=e631]:
+                          - text: hyprmcp/
+                          - emphasis [ref=e632]: mcp
+                          - text: "-"
+                          - emphasis [ref=e633]: gateway
+                      - generic [ref=e634]: Public archive
+                  - generic [ref=e636]:
+                    - emphasis [ref=e637]: MCP
+                    - text: OAuth
+                    - emphasis [ref=e638]: Proxy
+                    - text: incl. dynamic client registration (DCR),
+                    - emphasis [ref=e639]: MCP
+                    - text: prompt analytics and
+                    - emphasis [ref=e640]: MCP
+                    - text: firewall to build enterprise grade
+                    - emphasis [ref=e641]: MCP
+                    - text: servers.
+                  - generic [ref=e642]:
+                    - link "docker" [ref=e644] [cursor=pointer]:
+                      - /url: /topics/docker
+                    - link "golang" [ref=e646] [cursor=pointer]:
+                      - /url: /topics/golang
+                    - link "devops" [ref=e648] [cursor=pointer]:
+                      - /url: /topics/devops
+                    - link "oauth2" [ref=e650] [cursor=pointer]:
+                      - /url: /topics/oauth2
+                    - link "api-gateway" [ref=e652] [cursor=pointer]:
+                      - /url: /topics/api-gateway
+                  - list [ref=e653]:
+                    - listitem [ref=e654]:
+                      - generic "Go language" [ref=e657]: Go
+                    - generic [ref=e658]: ·
+                    - listitem [ref=e659]:
+                      - link "92 stars" [ref=e660] [cursor=pointer]:
+                        - /url: /hyprmcp/mcp-gateway/stargazers
+                        - img [ref=e661]
+                        - generic [ref=e663]: "92"
+                    - generic [ref=e664]: ·
+                    - listitem [ref=e665]:
+                      - generic [ref=e666]:
+                        - text: Updated
+                        - generic "2026年4月21日 GMT+8 23:49" [ref=e667]: on 4月21日
+                - link "Star" [ref=e670] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e671]:
+                    - generic:
+                      - img
+                    - generic [ref=e672]: Star
+              - generic [ref=e674]:
+                - generic [ref=e675]:
+                  - heading "unchase/antigravity-storage-manager" [level=3] [ref=e676]:
+                    - link "unchase/antigravity-storage-manager" [ref=e680] [cursor=pointer]:
+                      - /url: /unchase/antigravity-storage-manager
+                  - generic [ref=e682]:
+                    - text: Unified AI
+                    - emphasis [ref=e683]: Gateway
+                    - text: with visual dashboard, secure Google Drive sync, Telegram notifications, multi-account profiles, real-time quota monit…
+                  - generic [ref=e684]:
+                    - link "ai" [ref=e686] [cursor=pointer]:
+                      - /url: /topics/ai
+                    - link "conversation-analysis" [ref=e688] [cursor=pointer]:
+                      - /url: /topics/conversation-analysis
+                    - link "antigravity" [ref=e690] [cursor=pointer]:
+                      - /url: /topics/antigravity
+                    - link "antigravity-extension" [ref=e692] [cursor=pointer]:
+                      - /url: /topics/antigravity-extension
+                  - list [ref=e693]:
+                    - listitem [ref=e694]:
+                      - generic "TypeScript language" [ref=e697]: TypeScript
+                    - generic [ref=e698]: ·
+                    - listitem [ref=e699]:
+                      - link "90 stars" [ref=e700] [cursor=pointer]:
+                        - /url: /unchase/antigravity-storage-manager/stargazers
+                        - img [ref=e701]
+                        - generic [ref=e703]: "90"
+                    - generic [ref=e704]: ·
+                    - listitem [ref=e705]:
+                      - generic [ref=e706]:
+                        - text: Updated
+                        - generic "2026年4月5日 GMT+8 23:51" [ref=e707]: on 4月5日
+                - link "Star" [ref=e710] [cursor=pointer]:
+                  - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3Dmcp%2Bproxy%2Bgateway%26type%3Drepositories%26s%3Dstars
+                  - generic [ref=e711]:
+                    - generic:
+                      - img
+                    - generic [ref=e712]: Star
+            - navigation "Pagination" [ref=e715]:
+              - generic [ref=e716]:
+                - generic [ref=e717]:
+                  - img [ref=e718]
+                  - text: Previous
+                - link "Page 1" [ref=e720] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=1
+                  - text: "1"
+                - link "Page 2" [ref=e721] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=2
+                  - text: "2"
+                - link "Page 3" [ref=e722] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=3
+                  - text: "3"
+                - link "Page 4" [ref=e723] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=4
+                  - text: "4"
+                - link "Page 5" [ref=e724] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=5
+                  - text: "5"
+                - link "Page 6" [ref=e725] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=6
+                  - text: "6"
+                - link "Page 7..." [ref=e726] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=7
+                  - text: "7"
+                - text: …
+                - link "Page 19" [ref=e727] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=19
+                  - text: "19"
+                - link "Next Page" [ref=e728] [cursor=pointer]:
+                  - /url: https://github.com/search?q=mcp+proxy+gateway&type=repositories&s=stars&p=2
+                  - text: Next
+                  - img [ref=e729]
+          - generic [ref=e732]:
+            - generic [ref=e733]:
+              - img "Package icon" [ref=e735]
+              - heading "Sponsor open source projects you depend on" [level=2] [ref=e736]
+              - generic [ref=e737]: Contributors are working behind the scenes to make open source better for everyone—give them the help and recognition they deserve.
+              - link "Explore sponsorable projects" [ref=e738] [cursor=pointer]:
+                - /url: https://github.com/sponsors/explore
+                - text: Explore sponsorable projects
+                - img [ref=e739]
+            - generic [ref=e741]:
+              - generic [ref=e742]:
+                - img [ref=e743]
+                - text: ProTip!
+              - generic [ref=e745]:
+                - text: Press the
+                - generic [ref=e746]: /
+                - text: key to activate the search input again and adjust your query.

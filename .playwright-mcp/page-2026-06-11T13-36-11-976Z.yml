@@ -1,0 +1,88 @@
+- generic [ref=e1]:
+  - generic [ref=e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e7]:
+      - img [ref=e8]
+    - generic [ref=e11]:
+      - button "Open issues overlay" [ref=e12]:
+        - generic [ref=e13]:
+          - generic [ref=e14]: "0"
+          - generic [ref=e15]: "1"
+        - generic [ref=e16]: Issue
+      - button "Collapse issues badge" [ref=e17]:
+        - img [ref=e18]
+  - generic [ref=e20]:
+    - banner [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: MCP LEARNING HARNESS
+        - text: MISSION CONTROL v0.4.0
+      - navigation [ref=e24]:
+        - button "操作流" [ref=e25]:
+          - img [ref=e26]
+          - text: 操作流
+        - button "Blender" [ref=e29]:
+          - img [ref=e30]
+          - text: Blender
+        - button "GitHub" [ref=e33]:
+          - img [ref=e34]
+          - text: GitHub
+        - button "知识图谱" [active] [ref=e37]:
+          - img [ref=e38]
+          - text: 知识图谱
+        - button "测验" [ref=e41]:
+          - img [ref=e42]
+          - text: 测验
+      - generic [ref=e45]:
+        - generic [ref=e46]: EVT0
+        - generic [ref=e47]: ACT0
+        - generic [ref=e48]: TRM0
+    - generic [ref=e49]:
+      - complementary [ref=e50]:
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: 数据流
+            - text: "0"
+          - generic [ref=e55]:
+            - img [ref=e57]
+            - generic [ref=e59]:
+              - paragraph [ref=e60]: 等待 MCP 事件
+              - paragraph [ref=e61]: 连接 MCP Server 后数据将在此流动
+      - main [ref=e62]:
+        - generic [ref=e140]:
+          - generic [ref=e143]:
+            - img [ref=e145]
+            - generic [ref=e147]:
+              - paragraph [ref=e148]: 概念依赖图
+              - paragraph [ref=e149]: 点击操作流程图中的节点查看关联概念
+          - generic [ref=e151]:
+            - button "操作" [ref=e152]: 操作
+            - button "对象" [ref=e153]: 对象
+            - button "术语" [ref=e154]: 术语
+            - button "概念" [ref=e155]: 概念
+            - button "风险" [ref=e156]: 风险
+            - button "练习" [ref=e157]: 练习
+      - complementary [ref=e72]:
+        - generic [ref=e73]:
+          - button "术语" [ref=e74]:
+            - img [ref=e75]
+            - text: 术语
+          - button "详情" [ref=e77]:
+            - img [ref=e78]
+            - text: 详情
+          - button "图例" [ref=e80]:
+            - img [ref=e81]
+            - text: 图例
+        - generic [ref=e84]:
+          - generic [ref=e85]: 知识图谱
+          - generic [ref=e87]:
+            - img [ref=e89]
+            - generic [ref=e91]:
+              - paragraph [ref=e92]: 术语卡片
+              - paragraph [ref=e93]: 专业术语将在此处分层解释
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]: DISCONNECTED
+        - generic [ref=e98]: EVT 0
+        - generic [ref=e99]: ACT 0
+        - generic [ref=e100]: TRM 0
+      - button "CLEAR" [ref=e101]
+  - alert [ref=e102]

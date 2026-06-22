@@ -1,0 +1,48 @@
+{
+  "name": "mcp-learning-harness",
+  "version": "1.0.0",
+  "description": "MCP 工具调用的学习型中间层 — 把 AI Agent 的操作转译为可学习的知识",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "powershell -ExecutionPolicy Bypass -File scripts/start-dev.ps1",
+    "start:no-browser": "powershell -ExecutionPolicy Bypass -File scripts/start-dev.ps1 -SkipBrowser",
+    "start:no-docker": "powershell -ExecutionPolicy Bypass -File scripts/start-dev.ps1 -SkipDocker",
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:proxy": "npm run dev -w packages/proxy",
+    "dev:api": "npm run dev -w packages/api",
+    "dev:web": "npm run dev -w packages/web",
+    "build": "npm run build --workspaces",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:reset": "docker compose down -v && docker compose up -d",
+    "clean": "rimraf node_modules packages/*/node_modules packages/*/.next packages/*/dist",
+    "status": "curl -s http://localhost:4500/api/status | ConvertFrom-Json | ConvertTo-Json",
+    "mcp": "npx tsx packages/proxy/src/config/cli.ts"
+  },
+  "keywords": [
+    "mcp",
+    "learning",
+    "ai-agent",
+    "blender",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.5.0",
+    "typescript-eslint": "^8.60.1",
+    "vitest": "^2.0.0"
+  }
+}
